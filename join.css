@@ -1,0 +1,38 @@
+/* ── JOIN PAGE ── */
+.role-tabs {
+  display: flex; gap: 12px; flex-wrap: wrap; margin-bottom: 40px;
+}
+.role-tab {
+  padding: 13px 28px; border-radius: 12px;
+  border: 2px solid #E5E7EB; background: #fff;
+  font-family: var(--body); font-size: 1rem; font-weight: 600;
+  cursor: pointer; transition: all 0.2s; color: var(--text);
+}
+.role-tab:hover { border-color: var(--gold); }
+.role-tab.active { background: var(--indigo); color: #fff; border-color: var(--indigo); }
+
+.form-panel { max-width: 700px; }
+.form-panel.hidden { display: none; }
+
+.form-intro { margin-bottom: 36px; }
+.form-intro h2 { margin-bottom: 10px; }
+.form-intro p { color: #4B5563; }
+
+.styled-form .btn { width: 100%; padding: 15px; font-size: 1rem; margin-top: 8px; }
+
+.donation-amounts {
+  display: flex; gap: 10px; flex-wrap: wrap; margin-bottom: 28px;
+}
+.amt-btn {
+  padding: 10px 22px; border-radius: 10px;
+  border: 2px solid #E5E7EB; background: #fff;
+  font-family: var(--mono); font-size: 0.95rem; font-weight: 700;
+  cursor: pointer; transition: all 0.2s; color: var(--text);
+}
+.amt-btn:hover { border-color: var(--gold); color: var(--gold); }
+.amt-btn.active { background: var(--gold); color: var(--indigo); border-color: var(--gold); }
+
+.donate-note {
+  font-size: 0.82rem; color: var(--gray2);
+  margin-top: 12px; text-align: center;
+}
